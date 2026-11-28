@@ -1,4 +1,4 @@
-# BARQ Assessment — DevOps Internship Task
+# DevOps Task
 
 Two Flask instances (plus a third added live) behind NGINX, with PostgreSQL and Redis on
 an isolated backend network. See `troubleshooting.md` for the full investigation,
